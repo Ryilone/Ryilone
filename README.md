@@ -1,18 +1,14 @@
-# 💫 About Me:
-Learning java<br>Love to play games<br>want to be able to code mods<br>looking for any tips 
+### Turki
 
+I build small, careful software for my own life, then make it good enough for everyone else. Student at Loyola Marymount University, Los Angeles.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ryilone&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ryilone&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ryilone&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Portfolio → [ryilone.github.io](https://ryilone.github.io)**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **MacroMaxx** | Native iPhone macro tracker with offline USDA search, barcode scanning and Nutri-Score | SwiftUI · SQLite · HealthKit · WidgetKit |
+| **ClassPath** | Campus app for LMU: what class is next, and when to leave for it | Expo · React Native · TypeScript |
+| **SpotiHUD** | Spotify now-playing overlay for Minecraft, the desktop, and the Mac notch | Java · Fabric · Rust · Tauri · Swift |
+| **OSINT Panel** | Terminal toolkit for public-source lookups, with a Textual dashboard | Python · Rich · Textual |
 
----
-[![](https://visitcount.itsvg.in/api?id=ryilone&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Most repositories are private while the projects are still moving. Happy to walk through any of them.
